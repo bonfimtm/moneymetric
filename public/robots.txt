@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://moneymetric-f7c47.web.app/sitemap.xml
